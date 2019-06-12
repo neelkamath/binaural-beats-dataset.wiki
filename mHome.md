@@ -1,2 +1,0 @@
-- [Dataset structure](https://github.com/neelkamath/binaural-beats-dataset/wiki/Structure)
-- [How to name tracks](https://github.com/neelkamath/binaural-beats-dataset/wiki/Tracks)
