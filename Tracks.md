@@ -1,1 +1,1 @@
-.
+Since the type of binaural beat will already be obvious from its directory structure (e.g., alpha solfeggio tracks are placed in directories named as such), tracks are named after their frequencies. For example, `8.mp3` denotes a binaural beat of 8 Hz. For tracks having an additional frequency, such a base frequency or solfeggio frequency, it will be appended using an underscore (e.g., `8_180.mp3`).
